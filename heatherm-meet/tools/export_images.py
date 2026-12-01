@@ -4,6 +4,12 @@
 Originals live outside the repo (iPhone HEIC files in ~/Downloads, two
 screenshots from a WeChat temp folder). They are copied in as JPEGs so the
 page never depends on those folders existing.
+
+14-measurable-home is a macOS screenshot of measurable.ai, encoded from the
+PNG by hand:
+
+    sips -Z 1600 -s format jpeg -s formatOptions 84 shot.png \
+        --out assets/images/full/14-measurable-home.jpg
 """
 import subprocess
 from pathlib import Path

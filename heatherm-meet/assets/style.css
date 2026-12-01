@@ -480,6 +480,19 @@ figure.shot figcaption b {
 .shot--sq img { aspect-ratio: 1; object-fit: cover; }
 .shot--full img { border-radius: 0; box-shadow: none; }
 
+/* full-width plate: the site itself */
+.shot--site { margin-top: clamp(1.8rem, 3.4vw, 2.8rem); }
+.shot--site img {
+  border: 1px solid rgba(21, 22, 26, .12);
+  background: #12123a;
+  box-shadow: 0 1px 1px rgba(21, 22, 26, .05), 0 26px 48px -34px rgba(21, 22, 26, .6);
+}
+.shot--site figcaption a {
+  color: var(--blue);
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+}
+
 /* timeline */
 .timeline {
   margin: clamp(1.8rem, 3vw, 2.6rem) 0 0;
