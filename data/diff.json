@@ -1,0 +1,1395 @@
+{
+ "range": "16204befd..719303486",
+ "base": {
+  "sha": "16204befd",
+  "date": "2026-11-30 14:11",
+  "subject": "docs(posts): clarify attendance in AMD DevDay HK TL;DR"
+ },
+ "repo": "lzwjava/jekyll-ai-blog",
+ "title": "AMD AI DevDay Hong Kong · field notes, revised",
+ "stats": {
+  "adds": 49,
+  "dels": 49,
+  "files": 2
+ },
+ "commits": [
+  {
+   "sha": "719303486",
+   "date": "2026-11-30 06:20",
+   "subject": "chore(lint): Fix markdown lint issues"
+  },
+  {
+   "sha": "47240d411",
+   "date": "2026-11-30 06:16",
+   "subject": "chore(lang): Update language files"
+  }
+ ],
+ "files": [
+  {
+   "path": "_posts/en/2026-11-30-amd-world-tour-hk-en.md",
+   "name": "2026-11-30-amd-world-tour-hk-en.md",
+   "lang": "en",
+   "label": "English",
+   "dir": "_posts/en",
+   "stats": {
+    "adds": 3,
+    "dels": 3
+   },
+   "hunks": [
+    {
+     "header": "@@ -11,7 +11,7 @@ type: post",
+     "context": "type: post",
+     "lines": [
+      {
+       "t": "ctx",
+       "old": 11,
+       "new": 11,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 12,
+       "new": 12,
+       "text": "*AI Translation Tips: AMD AI 开发者日 · 香港站 is AMD AI DevDay Hong Kong, and the title is A Personal Experience on AMD AI DevDay Hong Kong; the post is a first-person account, so keep that framing; 香港龙群宾馆 is Dragon Hostel HK; 签注 is the endorsement attached to a Hong Kong / Macau entry permit — the permit alone is not enough to cross the border.*"
+      },
+      {
+       "t": "ctx",
+       "old": 13,
+       "new": 13,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 14,
+       "text": "*TL;DR: My Hong Kong and Macau entry permit had vanished in recent weeks, I had it replaced but forgot the endorsement, and a noon round trip at Futian Port still put me inside AMD AI DevDay Hong Kong at 3 p.m. — too late for the morning tracks, just in time for the tea break and the last talk. It was worth the trouble. ROCm 10.0 and its open-source ecosystem, RoboTwin simulation for robotic manipulation, robot reinforcement learning on AMD GPUs, EvoX as a hardware-agnostic runtime for physical AI, Ultralytics YOLO on ROCm, LingBot-VLA fine-tuning in the hands-on workshop, and a multi-agent team built from scratch with llama.cpp + OpenClaw. Off stage it was my third trip to Hong Kong, my cheapest bed so far at Dragon Hostel HK (about 120 CNY a night), and a hall full of conversations: AMD engineers I had messaged beforehand, students and engineers from India, embedded and chip-burning folks from Shenzhen, a VC, and a freelance designer. I pitched myopia research, my company, and my AI portfolio to people who might need it or want to collaborate with me. :)*"
+      },
+      {
+       "t": "add",
+       "new": 14,
+       "text": "*TL;DR: My Hong Kong and Macau entry permit had vanished in recent weeks, I had it replaced but forgot the endorsement, and a noon round trip at Futian Port still put me inside AMD AI DevDay Hong Kong at 3 p.m. — too late for the morning tracks, just in time for the tea break and the last talk. It was worth the trouble. Of the whole agenda I only sat in on one afternoon workshop — building a multi-agent team from scratch with llama.cpp + OpenClaw — and at night I tried to use AI to learn what I had missed: ROCm 10.0 and its open-source ecosystem, RoboTwin simulation for robotic manipulation, robot reinforcement learning on AMD GPUs, EvoX as a hardware-agnostic runtime for physical AI, Ultralytics YOLO on ROCm, and LingBot-VLA fine-tuning. Off stage it was my third trip to Hong Kong, my cheapest bed so far at Dragon Hostel HK (about 120 CNY a night), and a hall full of conversations: AMD employees, students and engineers from India, embedded and chip-burning folks from Shenzhen, a VC, and a freelance designer. I pitched myopia research, my company, and my AI portfolio to people who might need it or want to collaborate with me. :)*"
+      },
+      {
+       "t": "ctx",
+       "old": 15,
+       "new": 15,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 16,
+       "new": 16,
+       "text": "---"
+      },
+      {
+       "t": "ctx",
+       "old": 17,
+       "new": 17,
+       "text": ""
+      }
+     ],
+     "stats": {
+      "dels": 1,
+      "adds": 1
+     },
+     "label": "front matter"
+    },
+    {
+     "header": "@@ -151,9 +151,9 @@ The afternoon split into a hands-on workshop track — training LingBot-VLA with",
+     "context": "The afternoon split into a hands-on workshop track — training LingBot-VLA with",
+     "lines": [
+      {
+       "t": "ctx",
+       "old": 151,
+       "new": 151,
+       "text": "![](assets/images/amd-world-tour-hk/30-me.jpg){: .responsive }"
+      },
+      {
+       "t": "ctx",
+       "old": 152,
+       "new": 152,
+       "text": "*Me, in the hall*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 153,
+       "new": 153,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 154,
+       "text": "Before the event I actively messaged several AMD employees to introduce myself and ask about the agenda. That is how I got to know them, and at the venue we picked up the conversation in person. One reason they replied at all, I think, is the AMD AI DevMaster Hackathon I joined last time, where I received a Completion Award for [flux-reel](https://github.com/lzwjava/flux-reel). I also told them how much I like the open-source ROCm stack."
+      },
+      {
+       "t": "add",
+       "new": 154,
+       "text": "On the demo floor I chatted with several AMD employees and told them how much I like the open-source ROCm stack. I also mentioned that I participated in the AMD AI DevMaster Hackathon last time, where I received a Completion Award for [flux-reel](https://github.com/lzwjava/flux-reel)."
+      },
+      {
+       "t": "ctx",
+       "old": 155,
+       "new": 155,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 156,
+       "text": "I also met some young students and engineers from India — Dharun, Praneet, and Rithaeesh — and we talked about AI, reversal myopia, Hyderabad, models, the future of AI, and master's programmes in Hong Kong. At one point I told them I am a relative of Jensen Huang and Lisa Su, and they laughed hard. Thanks to my IELTS 6.5 — with an 8.5 in reading — and the years I have spent contracting as a banking engineer, I am now fairly comfortable with social networking in Hong Kong. I introduced people to my AI portfolio and to my TruthAI business at [truthsoft.dev](https://truthsoft.dev), and a number of them showed real interest. I also had a long chat with a freelance designer who is very interested in AI — her NFC card made the LinkedIn connection easy: one tap and we were linked."
+      },
+      {
+       "t": "add",
+       "new": 156,
+       "text": "I also met some young students and engineers from India — Dharun, Praneet, and Rithaeesh — and we talked about AI, reversal myopia, Hyderabad, models, the future of AI, and master's programmes in Hong Kong. At one point I told them I am a relative of Jensen Huang and Lisa Su, and they laughed hard. Thanks to my IELTS 6.5 — with an 8.5 in reading — and the years I have spent contracting as a banking engineer, I am now fairly comfortable with social networking in Hong Kong. I introduced people to my AI portfolio and to my TruthAI business at [truthsoft.dev](https://truthsoft.dev), and a number of them showed real interest. I also had a chat with a freelance designer who is very interested in AI — her NFC card made the LinkedIn connection easy: one tap and we were linked."
+      },
+      {
+       "t": "ctx",
+       "old": 157,
+       "new": 157,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 158,
+       "new": 158,
+       "text": "I also learned to pitch to people who might need what I do or want to collaborate with me. When I met someone with myopia, I pitched my myopia research at [lzwjava.com/vision-tips-en](https://lzwjava.com/vision-tips-en). When I met a VC, I pitched my company. When I met someone interested in AI, I pitched my AI portfolio. :)"
+      },
+      {
+       "t": "ctx",
+       "old": 159,
+       "new": 159,
+       "text": ""
+      }
+     ],
+     "stats": {
+      "dels": 2,
+      "adds": 2
+     },
+     "label": "### Meeting People"
+    }
+   ]
+  },
+  {
+   "path": "_posts/zh/2026-11-30-amd-world-tour-hk-zh.md",
+   "name": "2026-11-30-amd-world-tour-hk-zh.md",
+   "lang": "zh",
+   "label": "中文",
+   "dir": "_posts/zh",
+   "stats": {
+    "adds": 46,
+    "dels": 46
+   },
+   "hunks": [
+    {
+     "header": "@@ -4,82 +4,82 @@ generated: false",
+     "context": "generated: false",
+     "lines": [
+      {
+       "t": "ctx",
+       "old": 4,
+       "new": 4,
+       "text": "image: true"
+      },
+      {
+       "t": "ctx",
+       "old": 5,
+       "new": 5,
+       "text": "lang: zh"
+      },
+      {
+       "t": "ctx",
+       "old": 6,
+       "new": 6,
+       "text": "layout: post"
+      },
+      {
+       "t": "del",
+       "old": 7,
+       "text": "title: AMD AI DevDay香港个人体验"
+      },
+      {
+       "t": "add",
+       "new": 7,
+       "text": "title: 在 AMD AI DevDay 香港的个人经历"
+      },
+      {
+       "t": "ctx",
+       "old": 8,
+       "new": 8,
+       "text": "translated: true"
+      },
+      {
+       "t": "ctx",
+       "old": 9,
+       "new": 9,
+       "text": "type: post"
+      },
+      {
+       "t": "ctx",
+       "old": 10,
+       "new": 10,
+       "text": "---"
+      },
+      {
+       "t": "ctx",
+       "old": 11,
+       "new": 11,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 12,
+       "text": "*AI翻译提示：AMD AI 开发者日·香港站即AMD AI DevDay Hong Kong，标题为A Personal Experience on AMD AI DevDay Hong Kong；本文以第一人称叙述，请保持这一视角；香港龙群宾馆即Dragon Hostel HK；签注指往来港澳通行证上的签注——仅有通行证无法通关。*"
+      },
+      {
+       "t": "add",
+       "new": 12,
+       "text": "**AI 翻译建议：**AMD AI 开发者日·香港站即为 AMD AI DevDay Hong Kong，标题为“AMD AI DevDay Hong Kong 个人体验”；本文以第一人称叙述，请保持该视角；香港龙群宾馆即 Dragon Hostel HK；签注指附于港澳通行证上的许可——仅持通行证无法过关。"
+      },
+      {
+       "t": "ctx",
+       "old": 13,
+       "new": 13,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 14,
+       "text": "*太长不看版：我的港澳通行证在几周前不翼而飞，补办后忘了申请签注，福田口岸中午打了个来回，下午3点总算赶到了AMD AI DevDay香港站现场——错过了上午的议程，正好赶上茶歇和最后一场演讲。这一趟折腾值了。ROCm 10.0及其开源生态、RoboTwin机器人操作仿真、AMD GPU上的机器人强化学习、EvoX作为物理AI的硬件无关运行时、ROCm上的Ultralytics YOLO、动手实践环节的LingBot-VLA微调、以及用llama.cpp + OpenClaw从零搭建的多智能体团队。场外这是我第三次来香港，住过最便宜的一晚——香港龙群宾馆（约120元人民币一晚），还有满堂的对话：我提前联系过的AMD工程师、来自印度的学生和工程师、深圳来的嵌入式与芯片烧录从业者、一位风险投资人、以及一位自由设计师。我向可能需要或愿意合作的人介绍了我的近视研究、我的公司以及我的AI项目组合。:)"
+      },
+      {
+       "t": "add",
+       "new": 14,
+       "text": "**摘要：** 我的港澳通行证在最近几周内不翼而飞，补办了新证却忘了申请签注，中午在福田口岸折返一次后，终于在下午3点赶到了AMD AI DevDay香港站现场——错过了上午全部议程，刚好赶上茶歇和最后一场演讲。这一趟折腾值得。全天活动我只参加了一个下午的手工坊——用llama.cpp + OpenClaw从零搭建多智能体团队——晚上则尝试用AI学习错过的内容：ROCm 10.0及其开源生态、用于机器人操作的RoboTwin仿真平台、基于AMD GPU的机器人强化学习、EvoX作为物理AI的硬件无关运行时、ROCm上的Ultralytics YOLO，以及LingBot-VLA微调。台下则是我第三次造访香港，在龙群宾馆住到了迄今为止最便宜的床位（约120元人民币一晚），大厅里满是对话：AMD员工、来自印度的学生和工程师、深圳来的嵌入式与芯片烧录从业者、一位风险投资人，以及一位自由设计师。我向可能需要这些技术或希望与我合作的人介绍了我的近视研究、我的公司以及我的AI项目组合。:)"
+      },
+      {
+       "t": "ctx",
+       "old": 15,
+       "new": 15,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 16,
+       "new": 16,
+       "text": "---"
+      },
+      {
+       "t": "ctx",
+       "old": 17,
+       "new": 17,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 18,
+       "text": "AMD AI 开发者日全球巡展于2026年11月29日停靠香港站，地点在香港科学园。这是一个全天候的动手实践工作坊、合作伙伴演示以及大量GPU话题的盛会——而对我而言，在会场开门之前还有一段小小的冒险。"
+      },
+      {
+       "t": "add",
+       "new": 18,
+       "text": "AMD AI DevDay全球巡回展于2026年11月29日驻足香港，地点在香港科学园。这是一整天的动手实践工作坊、合作伙伴演示以及大量关于GPU的讨论——而对我来说，在会场大门打开之前，就已是小小的一段冒险。"
+      },
+      {
+       "t": "ctx",
+       "old": 19,
+       "new": 19,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 20,
+       "new": 20,
+       "text": "### 通行证插曲"
+      },
+      {
+       "t": "ctx",
+       "old": 21,
+       "new": 21,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 22,
+       "text": "活动前几周，我的港澳通行证怎么也找不到了。我放弃寻找，申请了补办——然后当然忘了申请签注。新卡是有效的，但没有签注，我过不了关。"
+      },
+      {
+       "t": "add",
+       "new": 22,
+       "text": "活动开始前几周，我找不到我的港澳通行证了。我放弃寻找并申请了补办——然后，当然又忘了办理签注。新卡有效，但没有签注就无法过关。"
+      },
+      {
+       "t": "ctx",
+       "old": 23,
+       "new": 23,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 24,
+       "text": "那天早上我从广州增城出发，中午前后到达福田口岸。我不得不折返，到附近的自助签注机打了个来回，再回来重新排队过关。这个插曲让我错过了整个上午的议程。"
+      },
+      {
+       "t": "add",
+       "new": 24,
+       "text": "当天早上我从广州增城出发，中午左右到达福田口岸。我不得不折返，到附近的24小时自助签注机办了个来回，然后再次返回口岸排队。这一趟折腾让我错过了整个上午的议程。"
+      },
+      {
+       "t": "ctx",
+       "old": 25,
+       "new": 25,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 26,
+       "new": 26,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 27,
+       "new": 27,
+       "text": "![](assets/images/amd-world-tour-hk/03-email-invite.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 28,
+       "text": "*那封“行前须知”邮件，一切由此开始*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 28,
+       "text": "*一切始于那封\"行前须知\"邮件*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 29,
+       "new": 29,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 30,
+       "text": "### 第三次香港之行"
+      },
+      {
+       "t": "add",
+       "new": 30,
+       "text": "### 第三次来香港"
+      },
+      {
+       "t": "ctx",
+       "old": 31,
+       "new": 31,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 32,
+       "text": "这是我第三次来香港。第一次是2023年6月，和妻子与大女儿一起旅行。第二次是2025年11月，主要来香港的比特币店买比特币。这次我终于找到了便宜的住处：香港龙群宾馆，一晚约120元人民币。"
+      },
+      {
+       "t": "add",
+       "new": 32,
+       "text": "这是我第三次来香港。第一次是2023年6月，与妻子和大女儿同行。第二次是2025年11月，主要为了去香港的一家比特币商店购买比特币。这次我终于找到了一个便宜的住处：香港龙群宾馆，约120元人民币一晚。"
+      },
+      {
+       "t": "ctx",
+       "old": 33,
+       "new": 33,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 34,
+       "new": 34,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 35,
+       "new": 35,
+       "text": "![](assets/images/amd-world-tour-hk/19-science-park-sky.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 36,
+       "text": "*科学园塔楼上空的湛蓝天空*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 36,
+       "text": "*科学园塔楼上空清澈的蓝天*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 37,
+       "new": 37,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 38,
+       "new": 38,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 39,
+       "new": 39,
+       "text": "![](assets/images/amd-world-tour-hk/20-science-park-lake.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 40,
+       "text": "*湖畔广场，一场婚纱照正在拍摄中*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 40,
+       "text": "*湖畔广场，正进行着一场婚纱摄影*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 41,
+       "new": 41,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 42,
+       "new": 42,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 43,
+       "new": 43,
+       "text": "![](assets/images/amd-world-tour-hk/02-venue-construction.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 44,
+       "text": "*当天拍摄的第一张照片，拍摄于14:49，入场途中*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 44,
+       "text": "*当天第一张照片，摄于14:49入场途中*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 45,
+       "new": 45,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 46,
+       "text": "我在科学园拍的第一张照片时间戳是14:49，下午3点左右我终于进入了场地。我迟到了，但只错过了上午的议程：我赶上了茶歇和当天最后一场演讲，还有时间参观演示区。"
+      },
+      {
+       "t": "add",
+       "new": 46,
+       "text": "我在科学园拍的第一张照片时间戳是14:49，大约下午3点我终于进入了场馆。我迟到了，但刚好只错过了上午的议程：赶上了茶歇和当天最后一场演讲，还有时间参观演示区。"
+      },
+      {
+       "t": "ctx",
+       "old": 47,
+       "new": 47,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 48,
+       "text": "### 注册与议程"
+      },
+      {
+       "t": "add",
+       "new": 48,
+       "text": "### 签到与议程"
+      },
+      {
+       "t": "ctx",
+       "old": 49,
+       "new": 49,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 50,
+       "text": "当天分为三个分会场。高锟会议中心上午的技术演讲涵盖："
+      },
+      {
+       "t": "add",
+       "new": 50,
+       "text": "活动日分为三个分会场。上午在高锟会议中心的技术演讲包括："
+      },
+      {
+       "t": "ctx",
+       "old": 51,
+       "new": 51,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 52,
+       "new": 52,
+       "text": "- 活动开幕及AMD × 香港科技园合作签约仪式"
+      },
+      {
+       "t": "del",
+       "old": 53,
+       "text": "- ROCm 10.0与开源生态系统"
+      },
+      {
+       "t": "del",
+       "old": 54,
+       "text": "- RoboTwin：用于机器人操作的可扩展仿真与基准测试平台"
+      },
+      {
+       "t": "del",
+       "old": 55,
+       "text": "- AMD GPU上的机器人强化学习"
+      },
+      {
+       "t": "del",
+       "old": 56,
+       "text": "- EvoX：用于演化物理AI的硬件无关运行时"
+      },
+      {
+       "t": "del",
+       "old": 57,
+       "text": "- 在AMD ROCm上使用Ultralytics YOLO构建真实世界AI"
+      },
+      {
+       "t": "del",
+       "old": 58,
+       "text": "- ROCm大使计划概述"
+      },
+      {
+       "t": "add",
+       "new": 53,
+       "text": "- ROCm 10.0 与开源生态系统"
+      },
+      {
+       "t": "add",
+       "new": 54,
+       "text": "- RoboTwin：面向机器人操作的可扩展仿真与基准测试平台"
+      },
+      {
+       "t": "add",
+       "new": 55,
+       "text": "- 基于AMD GPU的机器人强化学习"
+      },
+      {
+       "t": "add",
+       "new": 56,
+       "text": "- EvoX：用于物理AI进化的硬件无关运行时"
+      },
+      {
+       "t": "add",
+       "new": 57,
+       "text": "- 在AMD ROCm上使用Ultralytics YOLO构建现实世界AI"
+      },
+      {
+       "t": "add",
+       "new": 58,
+       "text": "- ROCm大使项目概览"
+      },
+      {
+       "t": "ctx",
+       "old": 59,
+       "new": 59,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 60,
+       "text": "下午分为动手实践工作坊——在AMD GPU上使用SFT训练LingBot-VLA，用RoboTwin评估机器人操作，基于GRPO强化学习的RLinf，以及使用llama.cpp + OpenClaw从零搭建多智能体团队——以及全下午的ROCm认证课程，涵盖架构、编程与优化。"
+      },
+      {
+       "t": "add",
+       "new": 60,
+       "text": "下午则分为动手实践工作坊——使用SFT在AMD GPU上训练LingBot-VLA并使用RoboTwin评估机器人操作、基于GRPO的强化学习RLinf，以及用llama.cpp + OpenClaw从零搭建多智能体团队——以及全天候的ROCm认证课程，涵盖架构、编程与优化。"
+      },
+      {
+       "t": "ctx",
+       "old": 61,
+       "new": 61,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 62,
+       "new": 62,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 63,
+       "new": 63,
+       "text": "![](assets/images/amd-world-tour-hk/16-registration-desk.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 64,
+       "text": "*AMD AI DevDay横幅前的签到处*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 64,
+       "text": "*AMD AI DevDay横幅前的签到台*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 65,
+       "new": 65,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 66,
+       "new": 66,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 67,
+       "new": 67,
+       "text": "![](assets/images/amd-world-tour-hk/28-agenda-poster.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 68,
+       "text": "*全天议程：三个分会场，从讲座到工作坊再到ROCm认证*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 68,
+       "text": "*全天议程：三个分会场，从演讲到工作坊再到ROCm认证*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 69,
+       "new": 69,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 70,
+       "new": 70,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 71,
+       "new": 71,
+       "text": "![](assets/images/amd-world-tour-hk/29-rocm-certification-track.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 72,
+       "text": "*指向ROCm认证课程的指示牌*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 72,
+       "text": "*指向ROCm认证分会场的指示牌*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 73,
+       "new": 73,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 74,
+       "new": 74,
+       "text": "### 演讲环节"
+      },
+      {
+       "t": "ctx",
+       "old": 75,
+       "new": 75,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 76,
+       "new": 76,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 77,
+       "new": 77,
+       "text": "![](assets/images/amd-world-tour-hk/01-audience.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 78,
+       "text": "*主会场，首场开始前已座无虚席*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 78,
+       "text": "*主会场，首场演讲前座无虚席*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 79,
+       "new": 79,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 80,
+       "new": 80,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 81,
+       "new": 81,
+       "text": "![](assets/images/amd-world-tour-hk/17-banner.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 82,
+       "text": "*“你AI开发的起点”*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 82,
+       "text": "*\"您的AI开发起点\"*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 83,
+       "new": 83,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 84,
+       "new": 84,
+       "text": "### 动手实践工作坊"
+      },
+      {
+       "t": "ctx",
+       "old": 85,
+       "new": 85,
+       "text": ""
+      }
+     ],
+     "stats": {
+      "dels": 27,
+      "adds": 27
+     },
+     "label": "front matter"
+    },
+    {
+     "header": "@@ -89,13 +89,13 @@ AMD AI 开发者日全球巡展于2026年11月29日停靠香港站，地点在",
+     "context": "AMD AI 开发者日全球巡展于2026年11月29日停靠香港站，地点在",
+     "lines": [
+      {
+       "t": "ctx",
+       "old": 89,
+       "new": 89,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 90,
+       "new": 90,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 91,
+       "new": 91,
+       "text": "![](assets/images/amd-world-tour-hk/10-coding-demo.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 92,
+       "text": "*大屏幕上的现场编程演示*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 92,
+       "text": "*大屏幕上实时编码演示*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 93,
+       "new": 93,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 94,
+       "text": "### 现场演示"
+      },
+      {
+       "t": "add",
+       "new": 94,
+       "text": "### 展区演示"
+      },
+      {
+       "t": "ctx",
+       "old": 95,
+       "new": 95,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 96,
+       "new": 96,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 97,
+       "new": 97,
+       "text": "![](assets/images/amd-world-tour-hk/22-code-and-create.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 98,
+       "text": "*“AMD AI编程与创作”：使用hk-dsl编写内核*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 98,
+       "text": "*\"AMD AI Code & Create\"：使用hk-dsl编写内核*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 99,
+       "new": 99,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 100,
+       "new": 100,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 101,
+       "new": 101,
+       "text": "![](assets/images/amd-world-tour-hk/21-physical-ai-lingbot.jpg){: .responsive }"
+      }
+     ],
+     "stats": {
+      "dels": 3,
+      "adds": 3
+     },
+     "label": "### 动手实践工作坊"
+    },
+    {
+     "header": "@@ -103,7 +103,7 @@ AMD AI 开发者日全球巡展于2026年11月29日停靠香港站，地点在",
+     "context": "AMD AI 开发者日全球巡展于2026年11月29日停靠香港站，地点在",
+     "lines": [
+      {
+       "t": "ctx",
+       "old": 103,
+       "new": 103,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 104,
+       "new": 104,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 105,
+       "new": 105,
+       "text": "![](assets/images/amd-world-tour-hk/23-micro-world-demo.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 106,
+       "text": "*AMD Micro-World演示：生成开放世界场景*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 106,
+       "text": "*AMD Micro-World演示，生成开放世界场景*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 107,
+       "new": 107,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 108,
+       "new": 108,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 109,
+       "new": 109,
+       "text": "![](assets/images/amd-world-tour-hk/24-robot-rl-demo.jpg){: .responsive }"
+      }
+     ],
+     "stats": {
+      "dels": 1,
+      "adds": 1
+     },
+     "label": "### 展区演示"
+    },
+    {
+     "header": "@@ -121,43 +121,43 @@ AMD AI 开发者日全球巡展于2026年11月29日停靠香港站，地点在",
+     "context": "AMD AI 开发者日全球巡展于2026年11月29日停靠香港站，地点在",
+     "lines": [
+      {
+       "t": "ctx",
+       "old": 121,
+       "new": 121,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 122,
+       "new": 122,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 123,
+       "new": 123,
+       "text": "![](assets/images/amd-world-tour-hk/12-partner-booths.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 124,
+       "text": "*社区合作伙伴演示：PaddlePaddle、机器人强化学习与超轻量级VLM*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 124,
+       "text": "*社区合作伙伴演示：飞桨PaddlePaddle、机器人强化学习以及超轻量级视觉语言模型VLM*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 125,
+       "new": 125,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 126,
+       "new": 126,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 127,
+       "new": 127,
+       "text": "![](assets/images/amd-world-tour-hk/27-amddevs-pc.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 128,
+       "text": "*一台带有#AMDDevs徽标的展示装机*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 128,
+       "text": "*带有#AMDDevs徽章的展示主机*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 129,
+       "new": 129,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 130,
+       "new": 130,
+       "text": "### 一点小惊喜"
+      },
+      {
+       "t": "ctx",
+       "old": 131,
+       "new": 131,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 132,
+       "new": 132,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 133,
+       "new": 133,
+       "text": "![](assets/images/amd-world-tour-hk/11-ryzen-gift.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 134,
+       "text": "*因提问第一个问题而获得的鼠标垫*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 134,
+       "text": "*因提问首个问题而获得的鼠标垫*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 135,
+       "new": 135,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 136,
+       "new": 136,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 137,
+       "new": 137,
+       "text": "![](assets/images/amd-world-tour-hk/13-rocm-badge.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 138,
+       "text": "*ROCm认证助理证书*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 138,
+       "text": "*ROCm认证助理奖章*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 139,
+       "new": 139,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 140,
+       "new": 140,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 141,
+       "new": 141,
+       "text": "![](assets/images/amd-world-tour-hk/14-rocm-badge-box.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 142,
+       "text": "*装在展示盒中的证书*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 142,
+       "text": "*置于展示盒中的奖章*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 143,
+       "new": 143,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 144,
+       "new": 144,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 145,
+       "new": 145,
+       "text": "![](assets/images/amd-world-tour-hk/15-rocm-badges.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 146,
+       "text": "*一排等待主人的ROCm认证助理证书*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 146,
+       "text": "*一排等待主人的ROCm认证助理奖章*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 147,
+       "new": 147,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 148,
+       "text": "### 与人交流"
+      },
+      {
+       "t": "add",
+       "new": 148,
+       "text": "### 与人会面"
+      },
+      {
+       "t": "ctx",
+       "old": 149,
+       "new": 149,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 150,
+       "new": 150,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 151,
+       "new": 151,
+       "text": "![](assets/images/amd-world-tour-hk/30-me.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 152,
+       "text": "*我在会场中*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 152,
+       "text": "*我，在会场大厅中*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 153,
+       "new": 153,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 154,
+       "text": "活动前我主动联系了几位AMD员工，介绍自己并询问议程安排。就这样我认识了他们，在会场我们又当面继续了交流。我认为他们愿意回复的原因之一是，我上次参加了AMD AI DevMaster黑客马拉松，凭借[flux-reel](https://github.com/lzwjava/flux-reel)获得了完赛证书。我还告诉他们我非常喜欢开源ROCm栈。"
+      },
+      {
+       "t": "add",
+       "new": 154,
+       "text": "在演示区，我与几位AMD员工交谈，告诉他们我非常喜欢开源的ROCm技术栈。我还提到上次我参加了AMD AI DevMaster黑客马拉松，并凭借[flux-reel](https://github.com/lzwjava/flux-reel)项目获得了完成奖。"
+      },
+      {
+       "t": "ctx",
+       "old": 155,
+       "new": 155,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 156,
+       "text": "我还遇到了一些来自印度的年轻学生和工程师——Dharun、Praneet和Rithaeesh——我们聊了AI、逆转近视、海得拉巴、模型、AI的未来以及香港的硕士项目。有一次我告诉他们我是黄仁勋和苏姿丰的亲戚，他们笑得前仰后合。多亏了我的雅思6.5分（阅读8.5）以及多年银行外包工程师的经历，我现在在香港社交已经相当自如了。我向大家介绍了我的AI项目组合以及我在[truthsoft.dev](https://truthsoft.dev)的TruthAI业务，不少人都表现出了浓厚兴趣。我还与一位对AI非常感兴趣的自由设计师聊了很久——她的NFC名片让LinkedIn加好友变得轻而易举：轻轻一碰，我们就加上了。"
+      },
+      {
+       "t": "add",
+       "new": 156,
+       "text": "我还遇到了几位来自印度的年轻学生和工程师——Dharun、Praneet和Rithaeesh——我们聊起了人工智能、近视逆转、海德拉巴、模型、AI的未来以及香港的硕士课程。聊天中我开玩笑说自己是黄仁勋和苏姿丰的亲戚，他们开怀大笑。多亏了我的雅思6.5分（阅读8.5分）以及多年从事银行工程师合同工的经历，我现在在香港的社交活动中已经相当自如。我向人们介绍了我的AI项目组合以及我在[truthsoft.dev](https://truthsoft.dev)上的TruthAI业务，不少人都表现出浓厚兴趣。我还与一位对AI非常感兴趣的自由设计师聊了聊——她的NFC名片让LinkedIn连接变得轻而易举：碰一下我们就加上了好友。"
+      },
+      {
+       "t": "ctx",
+       "old": 157,
+       "new": 157,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 158,
+       "text": "我还学会了向可能需要我做的事情或想与我合作的人推销自己。当我遇到近视的人时，我会介绍我的近视研究[lzwjava.com/vision-tips-en](https://lzwjava.com/vision-tips-en)。当我遇到风投时，我会介绍我的公司。当我遇到对AI感兴趣的人时，我会介绍我的AI项目组合。:)"
+      },
+      {
+       "t": "add",
+       "new": 158,
+       "text": "我还学会了如何向潜在的需求方或合作者推销。遇到近视的人，我就介绍我的近视研究网站[lzwjava.com/vision-tips-en](https://lzwjava.com/vision-tips-en)。遇到风险投资人，我就介绍我的公司。遇到对AI感兴趣的人，我就介绍我的AI项目组合。:)"
+      },
+      {
+       "t": "ctx",
+       "old": 159,
+       "new": 159,
+       "text": ""
+      },
+      {
+       "t": "del",
+       "old": 160,
+       "text": "还有来自深圳的人，从事芯片烧录和嵌入式系统的业务，一个为他人提供廉价图像推理栈的人，以及从事机器人技术的工程师。"
+      },
+      {
+       "t": "add",
+       "new": 160,
+       "text": "现场也有来自深圳的朋友，从事芯片烧录刻录以及嵌入式系统业务，一位为他人提供低成本图像推理解决方案的开发者，以及几位从事机器人技术的工程师。"
+      },
+      {
+       "t": "ctx",
+       "old": 161,
+       "new": 161,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 162,
+       "new": 162,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 163,
+       "new": 163,
+       "text": "![](assets/images/amd-world-tour-hk/04-ai-portrait-group.jpg){: .responsive }"
+      }
+     ],
+     "stats": {
+      "dels": 12,
+      "adds": 12
+     },
+     "label": "### 合作伙伴展位"
+    },
+    {
+     "header": "@@ -165,11 +165,11 @@ AMD AI 开发者日全球巡展于2026年11月29日停靠香港站，地点在",
+     "context": "AMD AI 开发者日全球巡展于2026年11月29日停靠香港站，地点在",
+     "lines": [
+      {
+       "t": "ctx",
+       "old": 165,
+       "new": 165,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 166,
+       "new": 166,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 167,
+       "new": 167,
+       "text": "![](assets/images/amd-world-tour-hk/05-ai-portrait-booth.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 168,
+       "text": "*与一位香港浸会大学的硕士生在演示间隙快速自拍*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 168,
+       "text": "*在演示间隙与一位香港浸会大学的硕士生快速自拍*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 169,
+       "new": 169,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 170,
+       "new": 170,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 171,
+       "new": 171,
+       "text": "![](assets/images/amd-world-tour-hk/06-ai-portrait-friend.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 172,
+       "text": "*与一位AMD员工在会场遇到了一位同行开发者*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 172,
+       "text": "*在大厅里与一位AMD员工及另一位开发者相识*{: .caption }"
+      },
+      {
+       "t": "ctx",
+       "old": 173,
+       "new": 173,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 174,
+       "new": 174,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 175,
+       "new": 175,
+       "text": "![](assets/images/amd-world-tour-hk/07-ai-portrait-escalator.jpg){: .responsive }"
+      }
+     ],
+     "stats": {
+      "dels": 2,
+      "adds": 2
+     },
+     "label": "### 与人会面"
+    },
+    {
+     "header": "@@ -177,4 +177,4 @@ AMD AI 开发者日全球巡展于2026年11月29日停靠香港站，地点在",
+     "context": "AMD AI 开发者日全球巡展于2026年11月29日停靠香港站，地点在",
+     "lines": [
+      {
+       "t": "ctx",
+       "old": 177,
+       "new": 177,
+       "text": ""
+      },
+      {
+       "t": "ctx",
+       "old": 178,
+       "new": 178,
+       "text": "{: .centered }"
+      },
+      {
+       "t": "ctx",
+       "old": 179,
+       "new": 179,
+       "text": "![](assets/images/amd-world-tour-hk/31-dragon-hostel-dorm.jpg){: .responsive }"
+      },
+      {
+       "t": "del",
+       "old": 180,
+       "text": "*我在香港龙群宾馆住的宿舍房间*{: .caption }"
+      },
+      {
+       "t": "add",
+       "new": 180,
+       "text": "*我在香港龙群宾馆住宿的宿舍房间*{: .caption }"
+      }
+     ],
+     "stats": {
+      "dels": 1,
+      "adds": 1
+     },
+     "label": "### 与人会面"
+    }
+   ]
+  }
+ ]
+}
