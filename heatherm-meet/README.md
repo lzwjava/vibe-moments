@@ -2,7 +2,7 @@
 
 One day in Central, Hong Kong — 1 December 2026.
 
-Visited [measurable.ai](https://measurable.ai) and met Hetherm Huang (黄何):
+Visited [measurable.ai](https://measurable.ai) and met Heatherm Huang (黄何):
 recent updates, a nice meal, and a reminder about focus. Ten years ago I stayed
 in his team for a week, then went back to Beijing to start Fun Live.
 

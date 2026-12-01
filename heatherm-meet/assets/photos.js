@@ -5,7 +5,7 @@ window.PHOTOS = [
   { file: "03-central-street.jpg", cap: "Central, from the window", capZh: "从窗口看中环" },
   { file: "04-wall-sign.jpg", cap: "量时度力，数往知来", capZh: "量时度力，数往知来" },
   { file: "05-window-bench.jpg", cap: "The window bench", capZh: "窗边的长凳" },
-  { file: "06-two-of-us.jpg", cap: "Hetherm and me", capZh: "黄何和我" },
+  { file: "06-two-of-us.jpg", cap: "Heatherm and me", capZh: "黄何和我" },
   { file: "07-lunch-set.jpg", cap: "Chicken rice and curry noodles", capZh: "海南鸡饭和咖喱牛肉面" },
   { file: "08-lunch-table.jpg", cap: "Lunch", capZh: "午饭" },
   { file: "09-central-1965.jpg", cap: "Central, 14:26", capZh: "中环，14:26" },
