@@ -1,0 +1,5 @@
+/amd-ai-devday-hk/assets/*
+  Cache-Control: public, max-age=604800
+
+/heatherm-meet/assets/*
+  Cache-Control: public, max-age=604800

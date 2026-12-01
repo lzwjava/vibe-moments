@@ -1,0 +1,14 @@
+# Anything listed here is not uploaded to Cloudflare.
+.git
+.gitignore
+.wrangler
+.dev.vars
+wrangler.jsonc
+package.json
+package-lock.json
+node_modules
+*.md
+**/tools
+.DS_Store
+**/.DS_Store
+.assetsignore

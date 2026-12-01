@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vibe-moments",
+  "compatibility_date": "2026-12-01",
+
+  // Serve the repo as plain static assets. Both folders become paths:
+  //   /amd-ai-devday-hk/  and  /heatherm-meet/
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
