@@ -41,6 +41,8 @@ SOURCES = {
     "11-dinner-hunan": (DL / "IMG_9888.HEIC", 1600, 82),
     "12-then-mural": (WX / "4e451c2182bb807f50fa58709cc0c027.jpg", 900, 90),
     "13-then-mailtime": (WX / "cd2ac3173d73b97e689c4529663f87d5.jpg", 900, 90),
+    # 2016, the two of us at MailTime — kept to the two of us only
+    "15-then-2016-us": (WX / "216d7f04056f68a373f2e0da8bd6465e.jpg", 1200, 85),
 }
 
 VARIANTS = {
