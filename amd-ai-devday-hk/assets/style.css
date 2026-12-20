@@ -952,3 +952,9 @@ h2 {
   }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Home button: label collapses to the arrow on narrow screens */
+@media (max-width: 430px) {
+  .btn-home { padding-inline: .7rem; }
+  .btn-home-label { display: none; }
+}
