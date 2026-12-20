@@ -85,6 +85,7 @@
     "18-colour",
     "23-amd-hall",
     "27-banquet",
+    "32-pigeon-abalone",
   ];
   if (stripRow) {
     const frag = document.createDocumentFragment();

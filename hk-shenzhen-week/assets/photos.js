@@ -31,6 +31,12 @@ window.PHOTOS = [
   { file: "25-ben2.jpg", cap: "BEN2, on stage, 15:31", capZh: "台上的 BEN2，15:31" },
   { file: "26-oceanbase.jpg", cap: "OceanBase, in the partner slide", capZh: "伙伴墙上的 OceanBase" },
   { file: "27-banquet.jpg", cap: "The table, 20:37", capZh: "一桌菜，20:37" },
-  { file: "28-selfie.jpg", cap: "Four of us, drawn, 20:32", capZh: "画出来的四个人，20:32" },
-  { file: "29-people.jpg", cap: "With Deepak, with Suthina, with Ale", capZh: "和 Deepak、和 Suthina、和 Ale", fit: "contain" }
+  { file: "28-fried-nests.jpg", cap: "Crisp nests and sweet chilli, 17:59", capZh: "炸丝窝配甜辣酱，17:59" },
+  { file: "29-prawns.jpg", cap: "Prawns on glass noodles, 18:03", capZh: "大虾粉丝，18:03" },
+  { file: "30-steamed-fish.jpg", cap: "Steamed fish, chilli down one side, 18:03", capZh: "蒸鱼，一边铺满辣椒，18:03" },
+  { file: "31-abalone.jpg", cap: "Abalone in the shell, 18:04", capZh: "带壳鲍鱼，18:04" },
+  { file: "32-pigeon-abalone.jpg", cap: "Roast pigeon and abalone, 18:05", capZh: "烧乳鸽和鲍鱼，18:05" },
+  { file: "33-table-spread.jpg", cap: "The lazy Susan, 18:37", capZh: "转盘上的菜，18:37" },
+  { file: "34-selfie.jpg", cap: "Four of us, drawn, 20:32", capZh: "画出来的四个人，20:32" },
+  { file: "35-people.jpg", cap: "With Deepak, with Suthina, with Ale", capZh: "和 Deepak、和 Suthina、和 Ale", fit: "contain" }
 ];

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Paint 28-selfie.jpg as a Ghibli still, then animate it with Veo.
+"""Paint 34-selfie.jpg as a Ghibli still, then animate it with Veo.
 
 Two Vertex AI calls, both from the same source photo:
 
-    still  gemini-3-pro-image (Nano Banana Pro, "global")  -> assets/images/full/28-ghibli.jpg
-    film   veo-3.1-generate-001 (us-central1, 8s, i2v)     -> assets/video/28-ghibli.mp4
+    still  gemini-3-pro-image (Nano Banana Pro, "global")  -> assets/images/full/34-ghibli.jpg
+    film   veo-3.1-generate-001 (us-central1, 8s, i2v)     -> assets/video/34-ghibli.mp4
 
 Requirements: an application-default Google login with Vertex access
 (`gcloud auth application-default login`), ffmpeg, and - on a network where
@@ -20,11 +20,11 @@ from pathlib import Path
 PROJECT = os.environ.get("GOOGLE_CLOUD_PROJECT", "graphite-ally-445108-k3")
 PROXY = os.environ.get("PROXY", "http://127.0.0.1:7890")
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "assets/images/full/28-selfie.jpg"
+SRC = ROOT / "assets/images/full/34-selfie.jpg"
 TMP = Path("/tmp/ghibli")
-IMG_OUT = ROOT / "assets/images/full/28-ghibli.jpg"
-VID_OUT = ROOT / "assets/video/28-ghibli.mp4"
-POSTER_OUT = ROOT / "assets/video/28-ghibli-poster.jpg"
+IMG_OUT = ROOT / "assets/images/full/34-ghibli.jpg"
+VID_OUT = ROOT / "assets/video/34-ghibli.mp4"
+POSTER_OUT = ROOT / "assets/video/34-ghibli-poster.jpg"
 
 STYLE = (
     "Reimagine this photograph as a finished key frame from a Studio Ghibli hand-painted animated film "
@@ -150,7 +150,7 @@ def install(raw: Path, src: Path) -> None:
     for variant, side, quality in (("full", 1600, 80), ("mid", 900, 72)):
         subprocess.run(["magick", str(src), "-resize", f"{side}x{side}>", "-strip",
                         "-interlace", "JPEG", "-quality", str(quality),
-                        str(ROOT / "assets/images" / variant / "28-ghibli.jpg")], check=True)
+                        str(ROOT / "assets/images" / variant / "34-ghibli.jpg")], check=True)
 
 
 def main() -> None:

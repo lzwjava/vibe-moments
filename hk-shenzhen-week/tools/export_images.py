@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Export photo variants for the hk-shenzhen-week page.
 
-Originals live in ~/Downloads: iPhone HEIC files, a few screenshots, and three
-photos shared by other people at the AMD developer day. They are converted to
+Originals live in ~/Downloads: iPhone HEIC files (including the six dish
+close-ups from the Shenzhen dinner), a few screenshots, and three photos
+shared by other people at the AMD developer day. They are converted to
 JPEG here (and only here) so the page never depends on those folders existing.
 
 HEIC is decoded by ImageMagick and every image is auto-oriented, so the pixels
@@ -33,6 +34,7 @@ SOURCES = {
     "08-haircut-80": (DL / "IMG_2274.HEIC", 1600, 78),
     "09-kerbside": (DL / "5150_1797413452_livephoto.HEIC", 1600, 78),
     "10-hamstr": (DL / "IMG_2290.HEIC", 1600, 78),
+    "11-proxy-repo": (DL / "Screenshot 2026-12-20 at 23.29.03.png", 1600, 84),
     "12-meetup": (DL / "IMG_2172.PNG", 1200, 84),
     "13-fde-slide": (DL / "IMG_2377.HEIC", 1600, 78),
     "14-chips": (DL / "IMG_2362.HEIC", 1600, 78),
@@ -51,8 +53,17 @@ SOURCES = {
     "25-ben2": (DL / "0d56d98e82c19634db8b81d99faec7.JPG", 1600, 80),
     "26-oceanbase": (DL / "IMG_3131.HEIC", 1600, 78),
     "27-banquet": (DL / "IMG_3280.JPG", 1600, 80),
-    "28-selfie": (DL / "Four Friends Smiling Indoors.png", 1600, 82),
-    "29-people": (DL / "D922F45E-C63E-4F4C-A8FD-47F258D50FA9.PNG", 1448, 84),
+
+    # The dishes themselves, 19 December, 17:59 – 18:37
+    "28-fried-nests": (DL / "IMG_3193.HEIC", 1600, 78),
+    "29-prawns": (DL / "IMG_3195.HEIC", 1600, 78),
+    "30-steamed-fish": (DL / "IMG_3196.HEIC", 1600, 78),
+    "31-abalone": (DL / "IMG_3197.HEIC", 1600, 78),
+    "32-pigeon-abalone": (DL / "IMG_3198.HEIC", 1600, 78),
+    "33-table-spread": (DL / "IMG_3214.HEIC", 1600, 78),
+
+    "34-selfie": (DL / "Four Friends Smiling Indoors.png", 1600, 82),
+    "35-people": (DL / "D922F45E-C63E-4F4C-A8FD-47F258D50FA9.PNG", 1448, 84),
 }
 
 VARIANTS = {
