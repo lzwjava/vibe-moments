@@ -7,6 +7,7 @@ Small photo-and-words sites, one folder per day.
 ├── index.html            hub page listing the moments
 ├── amd-ai-devday-hk/     AMD AI DevDay Hong Kong · 29 Nov 2026
 ├── heatherm-meet/        measurable.ai, Central · 1 Dec 2026
+├── hk-shenzhen-week/     Hong Kong → Shenzhen · 15–19 Dec 2026
 ├── wrangler.jsonc        Cloudflare Workers static-assets config
 ├── .assetsignore         files not uploaded to Cloudflare
 └── _headers              cache headers for both asset folders
@@ -23,6 +24,8 @@ Each folder is served as a path, not a subdomain:
 | `/amd-ai-devday-hk/zh` | `amd-ai-devday-hk/zh.html` |
 | `/heatherm-meet/` | `heatherm-meet/index.html` |
 | `/heatherm-meet/zh` | `heatherm-meet/zh.html` |
+| `/hk-shenzhen-week/` | `hk-shenzhen-week/index.html` |
+| `/hk-shenzhen-week/zh` | `hk-shenzhen-week/zh.html` |
 
 `html_handling: "auto-trailing-slash"` gives you that for free: `/heatherm-meet`
 redirects to `/heatherm-meet/`, and `/zh.html` redirects to `/zh`. All links
