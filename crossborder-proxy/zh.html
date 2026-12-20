@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一台电脑，两个出口 · mihomo-crossborder-proxy</title>
+<meta name="description" content="给香港工程师的试用，2026 年 12 月 14–20 日：两份 mihomo 配置，一个 -f 参数，和那两家不认香港 IP 的公司。">
+<meta name="theme-color" content="#f8f5ef">
+<meta property="og:type" content="article">
+<meta property="og:title" content="一台电脑，两个出口。">
+<meta property="og:description" content="给香港工程师的试用 —— mihomo-crossborder-proxy，2026 年 12 月。">
+<meta property="og:image" content="assets/images/full/04-repo.png">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span>crossborder<b>·proxy</b></span>
+  </a>
+  <nav class="chapters" aria-label="章节">
+    <a href="#block"><i>01</i>被拒</a>
+    <a href="#invert"><i>02</i>反过来</a>
+    <a href="#trial"><i>03</i>试用</a>
+    <a href="#photos"><i>04</i>照片</a>
+  </nav>
+  <div class="topbar-right">
+    <a class="btn" href="index.html" hreflang="en" lang="en">English</a>
+    <button class="btn" type="button" id="share">复制链接</button>
+  </div>
+</header>
+
+<!-- ───────────────────────────── cover ───────────────────────────── -->
+<section class="cover" id="top">
+  <div class="wrap cover-grid cover-grid--solo">
+    <div>
+      <p class="kicker">给香港工程师的试用 · 深水埗</p>
+      <h1>一台电脑，<br><em>两个出口。</em></h1>
+      <p class="cover-lede">香港和大陆是反过来的：这边几乎什么都直连——Google、GitHub、YouTube、Netflix、DeepSeek——只有两家公司不认香港：<strong>OpenAI</strong> 和 <strong>Anthropic</strong>。所以我写了两份 mihomo 配置，只差一个 <code>-f</code> 参数，放到 GitHub 上，发给身边的工程师试用。</p>
+      <ul class="cover-meta">
+        <li>2026 年 12 月 14–20 日</li>
+        <li>香港，深水埗</li>
+        <li>2 份配置</li>
+        <li>4 张截图</li>
+      </ul>
+    </div>
+  </div>
+
+  <figure class="wrap cover-shot">
+    <img src="assets/images/mid/04-repo.png"
+         srcset="assets/images/mid/04-repo.png 900w, assets/images/full/04-repo.png 1600w"
+         sizes="(max-width: 1120px) 92vw, 1040px"
+         alt="GitHub 上的 mihomo-crossborder-proxy 仓库：hk.yaml、cn.yaml、节点示例和探测脚本"
+         data-lightbox data-full="assets/images/full/04-repo.png"
+         data-cap="github.com/lzwjava/mihomo-crossborder-proxy，第五天">
+    <figcaption>
+      <b>mihomo-crossborder-proxy</b>
+      <a href="https://github.com/lzwjava/mihomo-crossborder-proxy">github.com/lzwjava/mihomo-crossborder-proxy ↗</a>
+      <span>MIT · 仓库里没有服务器地址，也没有密码</span>
+    </figcaption>
+  </figure>
+</section>
+
+<div class="facts">
+  <ul>
+    <li><b>2026.12.14</b><span>深水埗家宽，第一次实测</span></li>
+    <li><b>2 家</b><span>OpenAI 与 Anthropic 不认香港</span></li>
+    <li><b>1 个参数</b><span>-f hk.yaml ⇄ -f cn.yaml</span></li>
+    <li><b>158 ms</b><span>美国节点一个来回</span></li>
+  </ul>
+</div>
+
+<!-- ───────────────────────────── strip ───────────────────────────── -->
+<section class="strip">
+  <div class="wrap">
+    <div class="strip-head">
+      <p>四张截图，排成一行</p>
+      <a href="#photos">全部照片 ↓</a>
+    </div>
+    <div class="strip-row" id="strip-row"></div>
+  </div>
+</section>
+
+<main>
+
+  <!-- ─────────────────────── 01 被拒 ─────────────────────── -->
+  <section class="chapter" id="block">
+    <div class="wrap">
+      <header class="chapter-head reveal">
+        <p class="chapter-no">01 — 被拒</p>
+        <h2>在香港直连 ChatGPT</h2>
+        <p class="chapter-sub">403，错误页会把你这个 IP 打回来。</p>
+      </header>
+
+      <div class="prose reveal">
+        <p class="lead">拿香港的线路打开 ChatGPT，问什么都行：请求根本没到应用那边。</p>
+        <p>API 返回 <code>403 unsupported_country_region_territory</code>，登录接口也一样，所以不是 key 的问题。Claude 的说法是 <code>region_unavailable</code>：「Claude isn't available in your region.」</p>
+        <p>香港 IP 不是「延迟高一点的美国 IP」，它是第三个地区：OpenAI 的支持地区列表里没有香港，而同一条线上 DeepSeek、Kimi、Z.ai、OpenRouter 全都正常。</p>
+      </div>
+
+      <figure class="shot shot--plate reveal">
+        <img src="assets/images/mid/01-chatgpt-block.png"
+             srcset="assets/images/mid/01-chatgpt-block.png 900w, assets/images/full/01-chatgpt-block.png 1600w"
+             sizes="(max-width: 1100px) 92vw, 1040px"
+             alt="ChatGPT 的无法打开页面，Cloudflare 的编号里带着一个香港 IP"
+             loading="lazy" decoding="async"
+             data-lightbox data-full="assets/images/full/01-chatgpt-block.png"
+             data-cap="chatgpt.com，从 1.36.42.106 直连">
+        <figcaption><b>图 01</b>chatgpt.com，从 <code>1.36.42.106</code> 直连 · 页面上那行 <code>[IP:…]</code> 是 Cloudflare 眼里的你</figcaption>
+      </figure>
+
+      <blockquote class="pull reveal">
+        “响应体里带国名的 403 是代理问题；401 是登录问题。”
+        <cite>那天晚上记下来的判断法则</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ─────────────────────── 02 反过来 ─────────────────────── -->
+  <section class="chapter chapter--tint" id="invert">
+    <div class="wrap">
+      <header class="chapter-head reveal">
+        <p class="chapter-no">02 — 反过来</p>
+        <h2>其余全部直连</h2>
+        <p class="chapter-sub">一份规则表，两个默认，一个参数。</p>
+      </header>
+
+      <div class="prose reveal">
+        <p class="lead"><code>hk.yaml</code> 只做一件事：OpenAI 和 Anthropic 进节点，其余 <code>MATCH,DIRECT</code>。<code>cn.yaml</code> 是它的镜像：节点扛下几乎所有流量，国内域名直连。</p>
+        <p>两边端口完全一样：7890 / 7891 / 7892，控制口 9090。所以切换就是杀掉再起。浏览器、IDE、终端环境变量都不用动。</p>
+        <p>在香港「全部走代理」的代价是量得出来的：<code>google.com</code> 直连 0.098 s，走美国节点 0.409 s；<code>bilibili.com</code> 0.072 s 对 0.693 s。<code>chatgpt.com</code> 反过来——直连 0.037 s，出口写着 HK；走节点 0.347 s，出口写着 US。快而错，或者慢而对。</p>
+      </div>
+
+      <div class="cmd reveal"><div><b>$</b> mihomo -d ~/.config/mihomo -f ~/.config/mihomo/hk.yaml   <i># 在香港</i></div><div><b>$</b> mihomo -d ~/.config/mihomo -f ~/.config/mihomo/cn.yaml   <i># 在大陆</i></div></div>
+
+      <div class="cols cols--2 reveal" style="margin-top:1.1rem">
+        <figure class="shot shot--wide">
+          <img src="assets/images/mid/02-gpt-ok.png"
+               srcset="assets/images/mid/02-gpt-ok.png 900w, assets/images/full/02-gpt-ok.png 1600w"
+               sizes="(max-width: 620px) 100vw, 48vw"
+               alt="经节点访问，ChatGPT 正常打开"
+               loading="lazy" decoding="async"
+               data-lightbox data-full="assets/images/full/02-gpt-ok.png"
+               data-cap="走 hk.yaml 的 chatgpt.com —— 出口在美国">
+          <figcaption><b>图 02</b>chatgpt.com · 出口在美国</figcaption>
+        </figure>
+        <figure class="shot shot--wide">
+          <img src="assets/images/mid/03-claude-ok.png"
+               srcset="assets/images/mid/03-claude-ok.png 900w, assets/images/full/03-claude-ok.png 1600w"
+               sizes="(max-width: 620px) 100vw, 48vw"
+               alt="经节点访问，Claude 正常打开"
+               loading="lazy" decoding="async"
+               data-lightbox data-full="assets/images/full/03-claude-ok.png"
+               data-cap="走 hk.yaml 的 claude.ai —— 同一台电脑，同一分钟">
+          <figcaption><b>图 03</b>claude.ai · 同一台电脑，同一分钟</figcaption>
+        </figure>
+      </div>
+
+      <blockquote class="pull reveal">
+        “出口国家才是指标，延迟不是。”
+        <cite>整个设计就这一句</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ─────────────────────── 03 试用 ─────────────────────── -->
+  <section class="chapter" id="trial">
+    <div class="wrap">
+      <header class="chapter-head reveal">
+        <p class="chapter-no">03 — 试用</p>
+        <h2>发给了身边的工程师</h2>
+        <p class="chapter-sub">几十台电脑，两座城市，一个要求：把它弄坏。</p>
+      </header>
+
+      <div class="prose reveal">
+        <p class="lead">然后我把它放到 GitHub 上，MIT 协议，发给身边的人——香港和深圳的工程师，还有几个更远一点的。它不是产品，是一个人每周通勤用的配置，而这套通勤大多数人都一样。</p>
+        <p>每条消息里的要求都一样：跑一次 <code>tools/geo-probe.sh</code>，前后各一次，告诉我它在哪一步骗人。健康检查在拿到 403 的节点上照样通过，ping 说明不了任何事。</p>
+        <p>我要的不是「能用」，是每个应用的出口国家，和为此付出的延迟。</p>
+      </div>
+
+      <ol class="lessons reveal">
+        <li>
+          <h3>那个节点</h3>
+          <p>把 <code>nodes.example.yaml</code> 复制成 <code>~/.config/mihomo/nodes.yaml</code>，填上服务器和密码。它是唯一要保密的东西：两份 YAML 都通过 file provider 读它，所以仓库里那两份文件可以公开。</p>
+        </li>
+        <li>
+          <h3>两份策略</h3>
+          <p>把 <code>hk.yaml</code> 和 <code>cn.yaml</code> 放到它旁边。两边端口是故意做成一样的。</p>
+        </li>
+        <li>
+          <h3>跑起来</h3>
+          <p>在香港用 <code>hk.yaml</code>，在大陆用 <code>cn.yaml</code>。杀掉，再起，就这样——不用改客户端、不用改系统设置、不用改环境变量。</p>
+        </li>
+        <li>
+          <h3>验证</h3>
+          <p><code>./tools/geo-probe.sh -x 127.0.0.1:7892</code>。ChatGPT 和 Claude 能用返回 0，被拒返回 1。一秒钟的事，也只有这一句值得说。</p>
+        </li>
+      </ol>
+
+      <div class="cmd reveal"><div>country        HK  (ip &lt;hkt-ip&gt;, edge HKG) <i>—— 这是 OpenAI 看到的</i></div><div>openai-api     REFUSED (403 unsupported_country_region_territory)</div><div>openai-login   REFUSED (403 unsupported_country_region_territory)</div><div>anthropic      REFUSED (403 forbidden)</div><div>claude-web     REFUSED (403 region_unavailable)</div><div><span>VERDICT: ChatGPT/Claude REFUSED from HK — pick a node in another country</span></div></div>
+
+      <div class="prose reveal" style="margin-top:clamp(1.6rem,3vw,2.4rem)">
+        <p>还有两件事没做完。加一个日本或新加坡节点，ChatGPT 能从 158 ms 掉到 40 ms 左右，Claude 的流式输出最能感受到这个来回。Gemini 是故意留白的：从香港和从节点都是 200，所以那三条域名一直注释着，等谁先量到真正的封锁。</p>
+        <p><a class="btn btn-solid" href="https://github.com/lzwjava/mihomo-crossborder-proxy">仓库，以及所有的实测数据 ↗</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────── gallery ─────────────────────── -->
+  <section class="chapter chapter--tint" id="photos">
+    <div class="wrap">
+      <header class="chapter-head reveal">
+        <p class="chapter-no">所有</p>
+        <h2>四张截图</h2>
+        <p class="chapter-sub">一次被拒，两个出口，和它们所在的仓库。</p>
+      </header>
+      <div class="gallery reveal" id="gallery"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="kicker" style="color:var(--night-muted)">还在量</p>
+      <h2>试一下，<br><em>然后告诉我。</em></h2>
+    </div>
+    <div>
+      <p>
+        <a href="https://github.com/lzwjava/mihomo-crossborder-proxy">mihomo-crossborder-proxy ↗</a><br>
+        <a href="https://lzwjava.com">lzwjava.com ↗</a>
+      </p>
+      <button class="btn" type="button" id="share2">复制这个页面</button>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <span>香港，深水埗 · 2026 年 12 月</span>
+    <span>MIT · 没有统计，没有 cookie，就一个页面。</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-btn lb-close" type="button" aria-label="关闭">✕</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="上一张">←</button>
+  <button class="lb-btn lb-next" type="button" aria-label="下一张">→</button>
+  <figure>
+    <img alt="">
+    <figcaption></figcaption>
+  </figure>
+  <p class="lb-count"></p>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/photos.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

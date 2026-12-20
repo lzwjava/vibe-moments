@@ -8,6 +8,7 @@ Small photo-and-words sites, one folder per day.
 ├── amd-ai-devday-hk/     AMD AI DevDay Hong Kong · 29 Nov 2026
 ├── heatherm-meet/        measurable.ai, Central · 1 Dec 2026
 ├── hk-shenzhen-week/     Hong Kong → Shenzhen · 15–19 Dec 2026
+├── crossborder-proxy/    mihomo-crossborder-proxy trial · 14–20 Dec 2026
 ├── wrangler.jsonc        Cloudflare Workers static-assets config
 ├── .assetsignore         files not uploaded to Cloudflare
 └── _headers              cache headers for both asset folders
@@ -26,6 +27,8 @@ Each folder is served as a path, not a subdomain:
 | `/heatherm-meet/zh` | `heatherm-meet/zh.html` |
 | `/hk-shenzhen-week/` | `hk-shenzhen-week/index.html` |
 | `/hk-shenzhen-week/zh` | `hk-shenzhen-week/zh.html` |
+| `/crossborder-proxy/` | `crossborder-proxy/index.html` |
+| `/crossborder-proxy/zh` | `crossborder-proxy/zh.html` |
 
 `html_handling: "auto-trailing-slash"` gives you that for free: `/heatherm-meet`
 redirects to `/heatherm-meet/`, and `/zh.html` redirects to `/zh`. All links

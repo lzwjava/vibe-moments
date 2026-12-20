@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One laptop, two egress truths · mihomo-crossborder-proxy</title>
+<meta name="description" content="A trial for Hong Kong engineers, 14–20 December 2026: two mihomo configs, one -f flag, and the two vendors that refuse a Hong Kong IP.">
+<meta name="theme-color" content="#f8f5ef">
+<meta property="og:type" content="article">
+<meta property="og:title" content="One laptop, two egress truths.">
+<meta property="og:description" content="A trial for Hong Kong engineers — mihomo-crossborder-proxy, December 2026.">
+<meta property="og:image" content="assets/images/full/04-repo.png">
+<link rel="alternate" hreflang="zh-Hans" href="zh.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span>crossborder<b>·proxy</b></span>
+  </a>
+  <nav class="chapters" aria-label="Chapters">
+    <a href="#block"><i>01</i>The block</a>
+    <a href="#invert"><i>02</i>The inversion</a>
+    <a href="#trial"><i>03</i>The trial</a>
+    <a href="#photos"><i>04</i>Photos</a>
+  </nav>
+  <div class="topbar-right">
+    <a class="btn" href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+    <button class="btn" type="button" id="share">Copy link</button>
+  </div>
+</header>
+
+<!-- ───────────────────────────── cover ───────────────────────────── -->
+<section class="cover" id="top">
+  <div class="wrap cover-grid cover-grid--solo">
+    <div>
+      <p class="kicker">A trial for Hong Kong · 深水埗</p>
+      <h1>One laptop,<br><em>two egress truths.</em></h1>
+      <p class="cover-lede">Hong Kong is the mainland inverted. Almost everything here is direct — Google, GitHub, YouTube, Netflix, DeepSeek — and exactly two vendors refuse the city: <strong>OpenAI</strong> and <strong>Anthropic</strong>. So I wrote two mihomo configs that differ by one <code>-f</code> flag, put them on GitHub, and sent them round to the engineers I work with, to try.</p>
+      <ul class="cover-meta">
+        <li>14–20 December 2026</li>
+        <li>Sham Shui Po, Hong Kong</li>
+        <li>2 configs</li>
+        <li>4 screenshots</li>
+      </ul>
+    </div>
+  </div>
+
+  <figure class="wrap cover-shot">
+    <img src="assets/images/mid/04-repo.png"
+         srcset="assets/images/mid/04-repo.png 900w, assets/images/full/04-repo.png 1600w"
+         sizes="(max-width: 1120px) 92vw, 1040px"
+         alt="The mihomo-crossborder-proxy repository on GitHub: hk.yaml, cn.yaml, a node example, a probe script"
+         data-lightbox data-full="assets/images/full/04-repo.png"
+         data-cap="github.com/lzwjava/mihomo-crossborder-proxy, five days in">
+    <figcaption>
+      <b>mihomo-crossborder-proxy</b>
+      <a href="https://github.com/lzwjava/mihomo-crossborder-proxy">github.com/lzwjava/mihomo-crossborder-proxy ↗</a>
+      <span>MIT · no server address, no password, in the repo</span>
+    </figcaption>
+  </figure>
+</section>
+
+<div class="facts">
+  <ul>
+    <li><b>14 · 12 · 2026</b><span>first probe, HKT line, 深水埗</span></li>
+    <li><b>2 vendors</b><span>OpenAI and Anthropic refuse HK</span></li>
+    <li><b>1 flag</b><span>-f hk.yaml ⇄ -f cn.yaml</span></li>
+    <li><b>158 ms</b><span>the US node's round trip</span></li>
+  </ul>
+</div>
+
+<!-- ───────────────────────────── strip ───────────────────────────── -->
+<section class="strip">
+  <div class="wrap">
+    <div class="strip-head">
+      <p>Four screenshots, in a row</p>
+      <a href="#photos">All photos ↓</a>
+    </div>
+    <div class="strip-row" id="strip-row"></div>
+  </div>
+</section>
+
+<main>
+
+  <!-- ─────────────────────── 01 the block ─────────────────────── -->
+  <section class="chapter" id="block">
+    <div class="wrap">
+      <header class="chapter-head reveal">
+        <p class="chapter-no">01 — The block</p>
+        <h2>ChatGPT, from a Hong Kong IP</h2>
+        <p class="chapter-sub">403, and the error page prints the city back at you.</p>
+      </header>
+
+      <div class="prose reveal">
+        <p class="lead">Open a Hong Kong line and ask ChatGPT anything. The request never reaches the application.</p>
+        <p>The API answers <code>403 unsupported_country_region_territory</code>, and so does the login endpoint — so this is not a key problem. Claude says <code>region_unavailable</code>: “Claude isn't available in your region.”</p>
+        <p>A Hong Kong IP is not a US IP with more latency. It is a third region: missing from OpenAI's supported-country list, sitting on a cable where DeepSeek, Kimi, Z.ai and OpenRouter all answer fine.</p>
+      </div>
+
+      <figure class="shot shot--plate reveal">
+        <img src="assets/images/mid/01-chatgpt-block.png"
+             srcset="assets/images/mid/01-chatgpt-block.png 900w, assets/images/full/01-chatgpt-block.png 1600w"
+             sizes="(max-width: 1100px) 92vw, 1040px"
+             alt="ChatGPT's unable-to-load page with a Cloudflare reference showing a Hong Kong IP"
+             loading="lazy" decoding="async"
+             data-lightbox data-full="assets/images/full/01-chatgpt-block.png"
+             data-cap="chatgpt.com, direct from 1.36.42.106">
+        <figcaption><b>Fig. 01</b>chatgpt.com, direct from <code>1.36.42.106</code> · the <code>[IP:…]</code> on that page is Cloudflare's own opinion of you</figcaption>
+      </figure>
+
+      <blockquote class="pull reveal">
+        “A 403 whose body names a country is a proxy problem. A 401 is an auth problem.”
+        <cite>The rule of thumb I wrote down that evening</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ─────────────────────── 02 the inversion ─────────────────────── -->
+  <section class="chapter chapter--tint" id="invert">
+    <div class="wrap">
+      <header class="chapter-head reveal">
+        <p class="chapter-no">02 — The inversion</p>
+        <h2>Everything else stays direct</h2>
+        <p class="chapter-sub">One rule list, two defaults, one flag.</p>
+      </header>
+
+      <div class="prose reveal">
+        <p class="lead"><code>hk.yaml</code> does exactly one thing: OpenAI and Anthropic go through the node, everything else is <code>MATCH,DIRECT</code>. <code>cn.yaml</code> is its mirror image — the node carries nearly everything, mainland domains go direct.</p>
+        <p>The ports are identical on both sides, 7890 / 7891 / 7892 and controller 9090, so switching is kill and rerun. Browsers, IDEs and shell environment variables never change.</p>
+        <p>The cost of tunnel-everything here is measurable: <code>google.com</code> 0.098 s direct against 0.409 s through the US node, <code>bilibili.com</code> 0.072 s against 0.693 s. For <code>chatgpt.com</code> the numbers invert — 0.037 s direct, and the exit says HK; 0.347 s through the node, and the exit says US. Fast and wrong, or slow and right.</p>
+      </div>
+
+      <div class="cmd reveal"><div><b>$</b> mihomo -d ~/.config/mihomo -f ~/.config/mihomo/hk.yaml   <i># in Hong Kong</i></div><div><b>$</b> mihomo -d ~/.config/mihomo -f ~/.config/mihomo/cn.yaml   <i># in the mainland</i></div></div>
+
+      <div class="cols cols--2 reveal" style="margin-top:1.1rem">
+        <figure class="shot shot--wide">
+          <img src="assets/images/mid/02-gpt-ok.png"
+               srcset="assets/images/mid/02-gpt-ok.png 900w, assets/images/full/02-gpt-ok.png 1600w"
+               sizes="(max-width: 620px) 100vw, 48vw"
+               alt="ChatGPT loading normally, reached through the node"
+               loading="lazy" decoding="async"
+               data-lightbox data-full="assets/images/full/02-gpt-ok.png"
+               data-cap="chatgpt.com through hk.yaml — exits in the US">
+          <figcaption><b>Fig. 02</b>chatgpt.com · exits in the US</figcaption>
+        </figure>
+        <figure class="shot shot--wide">
+          <img src="assets/images/mid/03-claude-ok.png"
+               srcset="assets/images/mid/03-claude-ok.png 900w, assets/images/full/03-claude-ok.png 1600w"
+               sizes="(max-width: 620px) 100vw, 48vw"
+               alt="Claude loading normally, reached through the node"
+               loading="lazy" decoding="async"
+               data-lightbox data-full="assets/images/full/03-claude-ok.png"
+               data-cap="claude.ai through hk.yaml — same laptop, same minute">
+          <figcaption><b>Fig. 03</b>claude.ai · same laptop, same minute</figcaption>
+        </figure>
+      </div>
+
+      <blockquote class="pull reveal">
+        “The exit country is the metric. Latency is not.”
+        <cite>The whole design, in one line</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ─────────────────────── 03 the trial ─────────────────────── -->
+  <section class="chapter" id="trial">
+    <div class="wrap">
+      <header class="chapter-head reveal">
+        <p class="chapter-no">03 — The trial</p>
+        <h2>I sent it round</h2>
+        <p class="chapter-sub">A few dozen engineers, two cities, one ask: break it.</p>
+      </header>
+
+      <div class="prose reveal">
+        <p class="lead">Then I put it on GitHub under MIT and sent it around — the engineers I work with in Hong Kong and Shenzhen, and a handful further out. It is not a product. It is one commute's config that happens to be most people's commute.</p>
+        <p>The ask was the same in every message: run <code>tools/geo-probe.sh</code> before and after, and tell me where it lies. A health check passes on a node that still gets a 403, so a ping proves nothing.</p>
+        <p>What I want back is not “it works”. It is the exit country, per app, and the latency you pay to get it.</p>
+      </div>
+
+      <ol class="lessons reveal">
+        <li>
+          <h3>The node</h3>
+          <p>Copy <code>nodes.example.yaml</code> to <code>~/.config/mihomo/nodes.yaml</code> and fill in server and password. It is the only secret: both YAMLs load it through a file provider, so the two files in the repo stay publishable.</p>
+        </li>
+        <li>
+          <h3>The policies</h3>
+          <p>Copy <code>hk.yaml</code> and <code>cn.yaml</code> next to it. They share every port with each other, on purpose.</p>
+        </li>
+        <li>
+          <h3>The run</h3>
+          <p><code>hk.yaml</code> in Hong Kong, <code>cn.yaml</code> on the mainland. Kill, rerun, done — no client, no OS setting, no environment variable.</p>
+        </li>
+        <li>
+          <h3>The proof</h3>
+          <p><code>./tools/geo-probe.sh -x 127.0.0.1:7892</code>. Exit 0 when ChatGPT and Claude are usable, 1 when refused. It takes a second, and it is the only claim worth making.</p>
+        </li>
+      </ol>
+
+      <div class="cmd reveal"><div>country        HK  (ip &lt;hkt-ip&gt;, edge HKG) <i>— this is what OpenAI sees</i></div><div>openai-api     REFUSED (403 unsupported_country_region_territory)</div><div>openai-login   REFUSED (403 unsupported_country_region_territory)</div><div>anthropic      REFUSED (403 forbidden)</div><div>claude-web     REFUSED (403 region_unavailable)</div><div><span>VERDICT: ChatGPT/Claude REFUSED from HK — pick a node in another country</span></div></div>
+
+      <div class="prose reveal" style="margin-top:clamp(1.6rem,3vw,2.4rem)">
+        <p>Two things are still open. A JP or SG node would take ChatGPT from 158 ms to something near 40 ms, and Claude's streaming is where that round trip actually shows. Gemini is left out on purpose: it answers 200 from Hong Kong and from the node alike, so its three domains stay commented out until someone measures a real block.</p>
+        <p><a class="btn btn-solid" href="https://github.com/lzwjava/mihomo-crossborder-proxy">The repo, with the measurements ↗</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────── gallery ─────────────────────── -->
+  <section class="chapter chapter--tint" id="photos">
+    <div class="wrap">
+      <header class="chapter-head reveal">
+        <p class="chapter-no">All of it</p>
+        <h2>The four screenshots</h2>
+        <p class="chapter-sub">One block, two exits, and the repository they live in.</p>
+      </header>
+      <div class="gallery reveal" id="gallery"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="kicker" style="color:var(--night-muted)">still measuring</p>
+      <h2>Try it,<br><em>then tell me.</em></h2>
+    </div>
+    <div>
+      <p>
+        <a href="https://github.com/lzwjava/mihomo-crossborder-proxy">mihomo-crossborder-proxy ↗</a><br>
+        <a href="https://lzwjava.com">lzwjava.com ↗</a>
+      </p>
+      <button class="btn" type="button" id="share2">Copy this page</button>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <span>Sham Shui Po, Hong Kong · December 2026</span>
+    <span>MIT · no tracking, no cookies. Just a page.</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-btn lb-close" type="button" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous photo">←</button>
+  <button class="lb-btn lb-next" type="button" aria-label="Next photo">→</button>
+  <figure>
+    <img alt="">
+    <figcaption></figcaption>
+  </figure>
+  <p class="lb-count"></p>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/photos.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
