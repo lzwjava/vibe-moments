@@ -490,17 +490,6 @@ figure.shot figcaption b {
 }
 .shot--plate img { background: #1a1712; }
 
-/* the painted film plate: a looping still, so no zoom cursor */
-.shot--film video {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  border: 1px solid rgba(21, 22, 26, .12);
-  background: #1a1712;
-  box-shadow: 0 1px 1px rgba(21, 22, 26, .05), 0 26px 48px -34px rgba(21, 22, 26, .6);
-}
-
 .shot--site figcaption a {
   color: var(--blue);
   text-decoration: none;
@@ -848,8 +837,6 @@ figure.shot figcaption b {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
-  .shot--film video { display: none; }
-  .shot--film { background: url("video/28-ghibli-poster.jpg") center / cover no-repeat; }
 }
 
 /* ---------------------------- responsive ---------------------------- */
