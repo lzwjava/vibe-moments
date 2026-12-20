@@ -4,5 +4,8 @@
 /heatherm-meet/assets/*
   Cache-Control: public, max-age=604800
 
+/hk-shenzhen-week/assets/*
+  Cache-Control: public, max-age=604800
+
 /crossborder-proxy/assets/*
   Cache-Control: public, max-age=604800
