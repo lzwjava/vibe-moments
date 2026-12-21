@@ -11,6 +11,8 @@
 
   const isZh = (document.documentElement.lang || "en").toLowerCase().startsWith("zh");
   const capOf = (photo) => (isZh ? photo.capZh : photo.cap) || photo.cap;
+  /* some photographs carry baked-in text, so zh keeps its own copy */
+  const fileOf = (photo) => (isZh && photo.fileZh) || photo.file;
   const T = {
     copied: isZh ? "链接已复制" : "Link copied",
     prev: isZh ? "上一张" : "Previous photo",
@@ -94,11 +96,11 @@
       if (!photo) return;
       const fig = document.createElement("figure");
       const img = document.createElement("img");
-      img.src = "assets/images/sheet/" + photo.file;
+      img.src = "assets/images/sheet/" + fileOf(photo);
       img.alt = capOf(photo);
       img.loading = i < 4 ? "eager" : "lazy";
       img.dataset.lightbox = "";
-      img.dataset.full = "assets/images/full/" + photo.file;
+      img.dataset.full = "assets/images/full/" + fileOf(photo);
       img.dataset.cap = capOf(photo);
       const cap = document.createElement("figcaption");
       cap.textContent = String(i + 1).padStart(2, "0") + " · " + capOf(photo);
@@ -115,14 +117,14 @@
     photos.forEach((photo, i) => {
       const fig = document.createElement("figure");
       const img = document.createElement("img");
-      img.src = "assets/images/mid/" + photo.file;
-      img.srcset = `assets/images/mid/${photo.file} 900w, assets/images/full/${photo.file} 1600w`;
+      img.src = "assets/images/mid/" + fileOf(photo);
+      img.srcset = `assets/images/mid/${fileOf(photo)} 900w, assets/images/full/${fileOf(photo)} 1600w`;
       img.sizes = "(max-width: 620px) 45vw, 250px";
       img.alt = capOf(photo);
       img.loading = "lazy";
       if (photo.fit === "contain") img.classList.add("is-contain");
       img.dataset.lightbox = "";
-      img.dataset.full = "assets/images/full/" + photo.file;
+      img.dataset.full = "assets/images/full/" + fileOf(photo);
       img.dataset.cap = capOf(photo);
       const cap = document.createElement("figcaption");
       cap.textContent = String(i + 1).padStart(2, "0") + " · " + capOf(photo);

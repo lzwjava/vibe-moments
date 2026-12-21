@@ -32,7 +32,8 @@ SOURCES = {
     # 16 December — Causeway Bay / Mong Kok
     "07-beef-brisket": (DL / "IMG_2202.HEIC", 1600, 78),
     "08-haircut-80": (DL / "IMG_2274.HEIC", 1600, 78),
-    "09-kerbside": (DL / "5150_1797413452_livephoto.HEIC", 1600, 78),
+    "09-kerbside": (DL / "Gemini_Generated_Image_eb91710100709397.jpeg", 1600, 82),
+    "09-kerbside-zh": (DL / "Gemini_Generated_Image_26c0ff91ed7f3098.jpeg", 1600, 82),
     "10-hamstr": (DL / "IMG_2290.HEIC", 1600, 78),
     "11-proxy-repo": (DL / "Screenshot 2026-12-20 at 23.29.03.png", 1600, 84),
     "12-meetup": (DL / "IMG_2172.PNG", 1200, 84),

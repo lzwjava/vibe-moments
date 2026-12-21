@@ -11,7 +11,7 @@ window.PHOTOS = [
 
   { file: "07-beef-brisket.jpg", cap: "Beef brisket rice, 15:55", capZh: "牛腩饭，15:55" },
   { file: "08-haircut-80.jpg", cap: "A haircut, HK$80", capZh: "剪头发，80 港币" },
-  { file: "09-kerbside.jpg", cap: "Please don't let this out: AI founder Zhiwei, begging on a Hong Kong street", capZh: "别外传：AI 创业者志伟，在香港街头讨钱" },
+  { file: "09-kerbside.jpg", fileZh: "09-kerbside-zh.jpg", cap: "Don't spread this around: Li Zhiwei, a victim of China's real estate bubble, is begging on the streets of Hong Kong", capZh: "千万别传出去——中国房地产泡沫受害者李智维正在香港大街上讨钱" },
   { file: "10-hamstr.jpg", cap: "Hamstr, 18:30", capZh: "Hamstr，18:30" },
   { file: "12-meetup.jpg", cap: "HK LUG, winter 2026", capZh: "香港 Linux 用家聚會（2026 冬）", fit: "contain" },
   { file: "13-fde-slide.jpg", cap: "FDE, on the screen", capZh: "屏幕上的 FDE" },
