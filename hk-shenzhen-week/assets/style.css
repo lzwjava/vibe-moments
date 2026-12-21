@@ -779,6 +779,16 @@ figure.shot figcaption b {
 .footer a:hover { border-bottom-color: var(--night-ink); }
 .footer .btn { color: var(--night-ink); border-color: rgba(236, 231, 220, .35); }
 .footer .btn:hover { background: rgba(255, 255, 255, .08); }
+.footer-note {
+  margin-top: clamp(2rem, 4vw, 3rem);
+  max-width: 62ch;
+}
+.footer-note p {
+  font: .78rem/1.6 var(--mono);
+  letter-spacing: .02em;
+  color: var(--night-muted);
+}
+.footer-note strong { color: var(--night-ink); font-weight: 500; }
 .footer-legal {
   display: flex;
   flex-wrap: wrap;
